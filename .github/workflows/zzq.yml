@@ -1,0 +1,13 @@
+name: zzq workflow
+on: push
+jobs:
+  spaced:
+    name: " zzq-ci "
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
+  plain:
+    name: "zzq-plain"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
