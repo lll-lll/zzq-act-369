@@ -1,0 +1,8 @@
+name: zzq two
+on: push
+jobs:
+  nbsp:
+    name: "zzq-ci x"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
